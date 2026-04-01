@@ -20,7 +20,7 @@ Tugas ini mengimplementasikan sistem manajemen user sederhana menggunakan **ES M
 ## Hasil Output (Screenshot)
 Berikut adalah tampilan hasil eksekusi program:
 
-![Output Program](./.img/output.png)
+![Output Program](./img/output.png)
 
 ## Cara Menjalankan
 1. Pastikan Node.js sudah terinstal.
